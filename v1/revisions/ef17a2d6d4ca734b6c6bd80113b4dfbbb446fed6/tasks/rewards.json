@@ -1,0 +1,1681 @@
+{
+  "rewards": {
+    "daily.forma": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Forma"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "daily.sortie": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Ayatan Anasa Sculpture",
+                  "chance": 28
+                },
+                {
+                  "name": "Endo",
+                  "qty": 4000,
+                  "chance": 12
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 6000,
+                  "chance": 12
+                },
+                {
+                  "name": "Melee Riven Mod",
+                  "chance": 9.8
+                },
+                {
+                  "name": "Rifle Riven Mod",
+                  "chance": 7
+                },
+                {
+                  "name": "Pistol Riven Mod",
+                  "chance": 7
+                },
+                {
+                  "name": "3 Day Affinity Booster",
+                  "chance": 3.27
+                },
+                {
+                  "name": "3 Day Resource Drop Chance Booster",
+                  "chance": 3.27
+                },
+                {
+                  "name": "3 Day Mod Drop Chance Booster",
+                  "chance": 3.27
+                },
+                {
+                  "name": "Forma",
+                  "chance": 2.5
+                },
+                {
+                  "name": "Exilus Warframe Adapter",
+                  "chance": 2.5
+                },
+                {
+                  "name": "Orokin Reactor Blueprint",
+                  "chance": 2.5
+                },
+                {
+                  "name": "Orokin Catalyst Blueprint",
+                  "chance": 2.5
+                },
+                {
+                  "name": "Shotgun Riven Mod",
+                  "chance": 2.2
+                },
+                {
+                  "name": "Zaw Riven Mod",
+                  "chance": 1
+                },
+                {
+                  "name": "Kitgun Riven Mod",
+                  "chance": 1
+                },
+                {
+                  "name": "Legendary Core",
+                  "chance": 0.19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "daily.steelpath": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Steel Essence",
+                  "qty": 30
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.acrithis": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "id": "weekly-rotation",
+              "label": "Weekly rotation",
+              "note": "Five of these each week",
+              "rewards": [
+                {
+                  "name": "Orokin Reactor Blueprint"
+                },
+                {
+                  "name": "Orokin Catalyst Blueprint"
+                },
+                {
+                  "name": "Exilus Warframe Adapter"
+                },
+                {
+                  "name": "Exilus Weapon Adapter"
+                },
+                {
+                  "name": "Primary Arcane Adapter"
+                },
+                {
+                  "name": "Secondary Arcane Adapter"
+                },
+                {
+                  "name": "Forma Blueprint"
+                },
+                {
+                  "name": "Riven Mod",
+                  "options": [
+                    "Rifle",
+                    "Pistol",
+                    "Melee",
+                    "Zaw",
+                    "Kitgun",
+                    "Shotgun",
+                    "Companion Weapon"
+                  ]
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 10000
+                }
+              ]
+            },
+            {
+              "id": "daily-arcane",
+              "label": "Daily arcane",
+              "rewards": [
+                {
+                  "name": "Duviri Arcane",
+                  "options": [
+                    "Arcane Intention",
+                    "Arcane Power Ramp",
+                    "Arcane Reaper",
+                    "Longbow Sharpshot",
+                    "Primary Blight",
+                    "Primary Exhilarate",
+                    "Primary Obstruct",
+                    "Shotgun Vendetta",
+                    "Akimbo Slip Shot",
+                    "Secondary Shiver",
+                    "Secondary Outburst",
+                    "Magus Aggress"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.yonta": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Kuva",
+                  "qty": 35000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.circuit": {
+      "tabs": [
+        {
+          "id": "normal",
+          "groups": [
+            {
+              "id": "tier",
+              "n": 1,
+              "meta": 190,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Endo"
+                },
+                {
+                  "name": "Common Warframe Arcane"
+                },
+                {
+                  "name": "Credits",
+                  "qty": 10000
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 2,
+              "meta": 210,
+              "rewards": [
+                {
+                  "name": "Warframe Neuroptics Blueprint",
+                  "live": "circuit.normal"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 3,
+              "meta": 230,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Endo"
+                },
+                {
+                  "name": "Common Warframe Arcane"
+                },
+                {
+                  "name": "Credits",
+                  "qty": 10000
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 5,
+              "meta": 300,
+              "rewards": [
+                {
+                  "name": "Warframe Chassis Blueprint",
+                  "live": "circuit.normal"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 6,
+              "meta": 350,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Endo"
+                },
+                {
+                  "name": "Common Warframe Arcane"
+                },
+                {
+                  "name": "Credits",
+                  "qty": 50000
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 7,
+              "meta": 410,
+              "rewards": [
+                {
+                  "name": "Warframe Augment Mod",
+                  "live": "circuit.normal"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 8,
+              "meta": 480,
+              "rewards": [
+                {
+                  "name": "Warframe Systems Blueprint",
+                  "live": "circuit.normal"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 9,
+              "meta": 560,
+              "rewards": [
+                {
+                  "name": "Common Warframe Arcane"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 10,
+              "meta": 650,
+              "rewards": [
+                {
+                  "name": "Warframe Blueprint",
+                  "live": "circuit.normal"
+                }
+              ]
+            },
+            {
+              "id": "tier-repeat",
+              "label": "Tier 11 and up",
+              "meta": 900,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Credits",
+                  "qty": 1500
+                },
+                {
+                  "name": "Endo",
+                  "qty": 250
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sp",
+          "groups": [
+            {
+              "id": "tier",
+              "n": 1,
+              "meta": 285,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Duviri Arcane"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 6000
+                },
+                {
+                  "name": "Endo",
+                  "qty": 6000
+                },
+                {
+                  "name": "Exilus Warframe Adapter Blueprint"
+                },
+                {
+                  "name": "Exilus Weapon Adapter Blueprint"
+                },
+                {
+                  "name": "Forma Blueprint"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 2,
+              "meta": 315,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Reaper"
+                },
+                {
+                  "name": "Secondary Shiver"
+                },
+                {
+                  "name": "Longbow Sharpshot"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 3,
+              "meta": 345,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Duviri Arcane"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 6000
+                },
+                {
+                  "name": "Endo",
+                  "qty": 6000
+                },
+                {
+                  "name": "Exilus Warframe Adapter Blueprint"
+                },
+                {
+                  "name": "Exilus Weapon Adapter Blueprint"
+                },
+                {
+                  "name": "Forma Blueprint"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 4,
+              "meta": 390,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Duviri Arcane"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 6000
+                },
+                {
+                  "name": "Endo",
+                  "qty": 6000
+                },
+                {
+                  "name": "Exilus Warframe Adapter Blueprint"
+                },
+                {
+                  "name": "Exilus Weapon Adapter Blueprint"
+                },
+                {
+                  "name": "Forma Blueprint"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 5,
+              "meta": 450,
+              "rewards": [
+                {
+                  "name": "Incarnon Genesis",
+                  "live": "circuit.hard",
+                  "note": "With Opportunity Rank 9: or a Rifle, Pistol or Melee Riven Mod, or 20,000 Kuva"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 6,
+              "meta": 525,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Reaper"
+                },
+                {
+                  "name": "Secondary Shiver"
+                },
+                {
+                  "name": "Longbow Sharpshot"
+                },
+                {
+                  "name": "Veiled Riven Mod"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 7,
+              "meta": 615,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Reaper"
+                },
+                {
+                  "name": "Secondary Shiver"
+                },
+                {
+                  "name": "Longbow Sharpshot"
+                },
+                {
+                  "name": "Veiled Riven Mod"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 8,
+              "meta": 720,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Reaper"
+                },
+                {
+                  "name": "Secondary Shiver"
+                },
+                {
+                  "name": "Longbow Sharpshot"
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 9,
+              "meta": 840,
+              "rewards": [
+                {
+                  "name": "Steel Essence",
+                  "qty": 25
+                }
+              ]
+            },
+            {
+              "id": "tier",
+              "n": 10,
+              "meta": 975,
+              "rewards": [
+                {
+                  "name": "Incarnon Genesis",
+                  "live": "circuit.hard",
+                  "note": "With Opportunity Rank 9: or a Rifle, Pistol or Melee Riven Mod, or 20,000 Kuva"
+                }
+              ]
+            },
+            {
+              "id": "tier-repeat",
+              "label": "Tier 11 and up",
+              "meta": 1400,
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Secondary Outburst"
+                },
+                {
+                  "name": "Primary Blight"
+                },
+                {
+                  "name": "Akimbo Slip Shot"
+                },
+                {
+                  "name": "Arcane Power Ramp"
+                },
+                {
+                  "name": "Arcane Intention"
+                },
+                {
+                  "name": "Shotgun Vendetta"
+                },
+                {
+                  "name": "Primary Obstruct"
+                },
+                {
+                  "name": "Magus Aggress"
+                },
+                {
+                  "name": "Primary Exhilarate"
+                },
+                {
+                  "name": "Endo",
+                  "qty": 1000
+                },
+                {
+                  "name": "Credits",
+                  "qty": 50000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.ironwake": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Riven Mod",
+                  "qty": 2
+                },
+                {
+                  "name": "Riven Transmuter"
+                },
+                {
+                  "name": "Veiled Riven Cipher"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 35000
+                },
+                {
+                  "name": "Endo",
+                  "qty": 6000
+                },
+                {
+                  "name": "Credits",
+                  "qty": 150000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.teshin": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "id": "weekly-offer",
+              "label": "Weekly rotating offer",
+              "kind": "one",
+              "live": "teshin.rotation",
+              "liveOnly": true,
+              "rewards": [
+                {
+                  "name": "Umbra Forma Blueprint"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 50000
+                },
+                {
+                  "name": "Forma",
+                  "qty": 3
+                },
+                {
+                  "name": "Endo",
+                  "qty": 30000
+                },
+                {
+                  "name": "Riven Mod",
+                  "options": [
+                    "Rifle",
+                    "Zaw",
+                    "Kitgun",
+                    "Shotgun"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "evergreen",
+              "label": "Always available",
+              "rewards": [
+                {
+                  "name": "Veiled Riven Cipher"
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 10000
+                },
+                {
+                  "name": "Primary Arcane Adapter"
+                },
+                {
+                  "name": "Secondary Arcane Adapter"
+                },
+                {
+                  "name": "Stance Forma Blueprint"
+                },
+                {
+                  "name": "Relic Pack"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.descendia": {
+      "tabs": [
+        {
+          "id": "sp",
+          "groups": [
+            {
+              "id": "steel-essence",
+              "label": "Steel Essence",
+              "rewards": [
+                {
+                  "name": "Steel Essence",
+                  "qty": 25
+                }
+              ]
+            },
+            {
+              "id": "weekly-floor21",
+              "label": "This week, on Steel Path Infernum 21",
+              "rewards": [
+                {
+                  "name": "Eidolon Lens Blueprint",
+                  "qty": 1
+                }
+              ]
+            },
+            {
+              "id": "uncommon",
+              "label": "Uncommon",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Forma Blueprint",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Melee Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Pistol Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Rifle Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Shotgun Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Zaw Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Kitgun Riven Mod",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Primary Arcane Adapter",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Secondary Arcane Adapter",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Melee Arcane Adapter",
+                  "chance": 7.14
+                },
+                {
+                  "name": "Amp Arcane Adapter",
+                  "chance": 7.14
+                },
+                {
+                  "name": "3 Day Affinity Booster",
+                  "chance": 7.14
+                },
+                {
+                  "name": "3 Day Resource Drop Chance Booster",
+                  "chance": 7.14
+                },
+                {
+                  "name": "3 Day Mod Drop Chance Booster",
+                  "chance": 7.14
+                }
+              ]
+            },
+            {
+              "id": "rare",
+              "label": "Rare",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Orokin Catalyst Blueprint",
+                  "chance": 19.36
+                },
+                {
+                  "name": "Orokin Reactor Blueprint",
+                  "chance": 19.36
+                },
+                {
+                  "name": "Omni Forma Blueprint",
+                  "chance": 19.36
+                },
+                {
+                  "name": "Eidolon Lens Blueprint",
+                  "chance": 19.36
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 7.52
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 7.52
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 7.52
+                }
+              ]
+            },
+            {
+              "id": "arcane",
+              "label": "Arcane (Infernum 6 and 13)",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Enhancement",
+                  "options": [
+                    "Primary Bulwark",
+                    "Melee Careen",
+                    "Primary Overcharge",
+                    "Arcane Expertise",
+                    "Arcane Persistence",
+                    "Arcane Circumvent",
+                    "Secondary Irradiate",
+                    "Arcane Concentration",
+                    "Primary Debilitate"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "arcane-triple",
+              "label": "Triple arcane (Infernum 20)",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Enhancement",
+                  "qty": 3,
+                  "options": [
+                    "Primary Bulwark",
+                    "Melee Careen",
+                    "Primary Overcharge",
+                    "Arcane Expertise",
+                    "Arcane Persistence",
+                    "Arcane Circumvent",
+                    "Secondary Irradiate",
+                    "Arcane Concentration",
+                    "Primary Debilitate"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "normal",
+          "groups": [
+            {
+              "id": "arcane-triple",
+              "label": "Triple arcane (Infernum 20)",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Arcane Enhancement",
+                  "qty": 3,
+                  "options": [
+                    "Arcane Consequence",
+                    "Arcane Ice",
+                    "Arcane Momentum",
+                    "Arcane Nullifier",
+                    "Arcane Tempo",
+                    "Arcane Warmth",
+                    "Arcane Deflection",
+                    "Arcane Healing",
+                    "Arcane Resistance",
+                    "Arcane Victory",
+                    "Arcane Acceleration",
+                    "Arcane Agility",
+                    "Arcane Awakening",
+                    "Arcane Eruption",
+                    "Arcane Phantasm",
+                    "Arcane Strike",
+                    "Arcane Precision",
+                    "Arcane Pulse",
+                    "Arcane Ultimatum",
+                    "Arcane Trickery",
+                    "Arcane Velocity",
+                    "Arcane Arachne",
+                    "Arcane Avenger",
+                    "Arcane Fury",
+                    "Arcane Rage",
+                    "Arcane Aegis",
+                    "Arcane Guardian"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.archonhunt": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "id": "guaranteed",
+              "label": "Guaranteed",
+              "note": "80% regular, 20% Tauforged (+20% per miss)",
+              "rewards": [
+                {
+                  "name": "Crimson Archon Shard",
+                  "note": "Archon Amar",
+                  "when": "archon.amar"
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "note": "Archon Nira",
+                  "when": "archon.nira"
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "note": "Archon Boreal",
+                  "when": "archon.boreal"
+                }
+              ]
+            },
+            {
+              "id": "pool",
+              "label": "Reward pool",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Ayatan Anasa Sculpture"
+                },
+                {
+                  "name": "Endo",
+                  "qty": 8000
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 12000
+                },
+                {
+                  "name": "Riven Mod",
+                  "options": [
+                    "Rifle",
+                    "Pistol",
+                    "Shotgun",
+                    "Melee",
+                    "Zaw",
+                    "Kitgun"
+                  ]
+                },
+                {
+                  "name": "Forma"
+                },
+                {
+                  "name": "Exilus Warframe Adapter"
+                },
+                {
+                  "name": "Orokin Reactor Blueprint"
+                },
+                {
+                  "name": "Orokin Catalyst Blueprint"
+                },
+                {
+                  "name": "3 Day Affinity Booster"
+                },
+                {
+                  "name": "3 Day Resource Drop Chance Booster"
+                },
+                {
+                  "name": "3 Day Mod Drop Chance Booster"
+                },
+                {
+                  "name": "Legendary Core"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.calendar": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "id": "possible",
+              "label": "Possible rewards",
+              "note": "Varies by season, see the prizes above",
+              "rewards": [
+                {
+                  "name": "Archon Shard",
+                  "note": "Any color, not Tauforged"
+                },
+                {
+                  "name": "3 Day Affinity Booster"
+                },
+                {
+                  "name": "3 Day Mod Drop Chance Booster"
+                },
+                {
+                  "name": "3 Day Resource Drop Chance Booster"
+                },
+                {
+                  "name": "Exilus Warframe Adapter"
+                },
+                {
+                  "name": "Exilus Weapon Adapter",
+                  "note": "Built or blueprint"
+                },
+                {
+                  "name": "Primary Arcane Adapter"
+                },
+                {
+                  "name": "Secondary Arcane Adapter"
+                },
+                {
+                  "name": "Melee Arcane Adapter"
+                },
+                {
+                  "name": "Omni Forma Blueprint"
+                },
+                {
+                  "name": "Forma",
+                  "note": "Built or blueprint"
+                },
+                {
+                  "name": "Orokin Reactor Blueprint"
+                },
+                {
+                  "name": "Orokin Catalyst Blueprint"
+                },
+                {
+                  "name": "Riven Mod",
+                  "options": [
+                    "Rifle",
+                    "Pistol",
+                    "Melee",
+                    "Zaw",
+                    "Kitgun",
+                    "Shotgun",
+                    "Companion Weapon"
+                  ]
+                },
+                {
+                  "name": "Kuva"
+                },
+                {
+                  "name": "Endo"
+                },
+                {
+                  "name": "Vosfor"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.bird3": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Archon Shard",
+                  "options": [
+                    "Crimson",
+                    "Amber",
+                    "Azure"
+                  ],
+                  "note": "Color rotates weekly, Cavia Rank 5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.netracells": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Melee Arcane Adapter",
+                  "chance": 15
+                },
+                {
+                  "name": "Melee Crescendo",
+                  "chance": 10
+                },
+                {
+                  "name": "Melee Duplicate",
+                  "chance": 10
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 4.17
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 4.17
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 4.17
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.elitedeepa": {
+      "tabs": [
+        {
+          "id": "silver",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Melee Duplicate",
+                  "chance": 10
+                },
+                {
+                  "name": "Melee Crescendo",
+                  "chance": 10
+                },
+                {
+                  "name": "Melee Arcane Adapter",
+                  "chance": 15
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 17.5
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 4.17
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 4.17
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 4.17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gold",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Melee Duplicate",
+                  "chance": 15
+                },
+                {
+                  "name": "Melee Crescendo",
+                  "chance": 15
+                },
+                {
+                  "name": "Melee Arcane Adapter",
+                  "chance": 5
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 13.13
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 13.13
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 13.13
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 8.54
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 8.54
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 8.54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legendary",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Melee Duplicate",
+                  "chance": 25
+                },
+                {
+                  "name": "Melee Crescendo",
+                  "chance": 25
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 16.67
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 16.67
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 16.67
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.elitetemporala": {
+      "tabs": [
+        {
+          "id": "silver",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Arcane Escapist",
+                  "chance": 8.76
+                },
+                {
+                  "name": "Arcane Hot Shot",
+                  "chance": 8.76
+                },
+                {
+                  "name": "Arcane Universal Fallout",
+                  "chance": 8.76
+                },
+                {
+                  "name": "Elemental Vice",
+                  "chance": 13.14
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 15.33
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 15.33
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 15.33
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 3.65
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 3.65
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 3.65
+                },
+                {
+                  "name": "Omni Forma Blueprint",
+                  "chance": 3.65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gold",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Arcane Escapist",
+                  "chance": 8.51
+                },
+                {
+                  "name": "Arcane Hot Shot",
+                  "chance": 8.51
+                },
+                {
+                  "name": "Arcane Universal Fallout",
+                  "chance": 8.51
+                },
+                {
+                  "name": "Elemental Vice",
+                  "chance": 2.84
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 7.45
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 7.45
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 7.45
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 4.84
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 4.84
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 4.84
+                },
+                {
+                  "name": "Emerald Archon Shard",
+                  "chance": 5.59
+                },
+                {
+                  "name": "Topaz Archon Shard",
+                  "chance": 5.59
+                },
+                {
+                  "name": "Violet Archon Shard",
+                  "chance": 5.59
+                },
+                {
+                  "name": "Tauforged Emerald Archon Shard",
+                  "chance": 3.64
+                },
+                {
+                  "name": "Tauforged Topaz Archon Shard",
+                  "chance": 3.64
+                },
+                {
+                  "name": "Tauforged Violet Archon Shard",
+                  "chance": 3.64
+                },
+                {
+                  "name": "Omni Forma",
+                  "chance": 7.09
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legendary",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Arcane Escapist",
+                  "chance": 13.66
+                },
+                {
+                  "name": "Arcane Hot Shot",
+                  "chance": 13.66
+                },
+                {
+                  "name": "Arcane Universal Fallout",
+                  "chance": 13.66
+                },
+                {
+                  "name": "Tauforged Crimson Archon Shard",
+                  "chance": 9.11
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "chance": 9.11
+                },
+                {
+                  "name": "Tauforged Amber Archon Shard",
+                  "chance": 9.11
+                },
+                {
+                  "name": "Tauforged Emerald Archon Shard",
+                  "chance": 6.83
+                },
+                {
+                  "name": "Tauforged Topaz Archon Shard",
+                  "chance": 6.83
+                },
+                {
+                  "name": "Tauforged Violet Archon Shard",
+                  "chance": 6.83
+                },
+                {
+                  "name": "Omni Forma",
+                  "chance": 11.2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.icebind": {
+      "tabs": [
+        {
+          "id": "crested",
+          "groups": [
+            {
+              "id": "guaranteed",
+              "label": "Guaranteed",
+              "rewards": [
+                {
+                  "name": "Riven Splicer"
+                }
+              ]
+            },
+            {
+              "id": "kuva",
+              "label": "Kuva",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Kuva",
+                  "qty": 7500,
+                  "chance": 69
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 17500,
+                  "chance": 30
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 100000,
+                  "chance": 1
+                }
+              ]
+            },
+            {
+              "id": "additional",
+              "label": "Additional reward",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Riven Transmuter",
+                  "chance": 5
+                },
+                {
+                  "name": "Veiled Riven Cipher",
+                  "chance": 5
+                },
+                {
+                  "name": "Omni Forma",
+                  "chance": 10
+                },
+                {
+                  "name": "Forma",
+                  "qty": 3,
+                  "chance": 10
+                },
+                {
+                  "name": "Melee Riven Mod",
+                  "chance": 10.5
+                },
+                {
+                  "name": "Pistol Riven Mod",
+                  "chance": 8.75
+                },
+                {
+                  "name": "Rifle Riven Mod",
+                  "chance": 8.75
+                },
+                {
+                  "name": "Shotgun Riven Mod",
+                  "chance": 4.55
+                },
+                {
+                  "name": "Archgun Riven Mod",
+                  "chance": 1.22
+                },
+                {
+                  "name": "Companion Weapon Riven Mod",
+                  "chance": 1.22
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 11.67
+                },
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 11.67
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 11.67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "frozen",
+          "groups": [
+            {
+              "id": "guaranteed",
+              "label": "Guaranteed",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Kuva",
+                  "qty": 1750,
+                  "chance": 65
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 3500,
+                  "chance": 30
+                },
+                {
+                  "name": "Kuva",
+                  "qty": 7500,
+                  "chance": 5
+                }
+              ]
+            },
+            {
+              "id": "additional",
+              "label": "Additional reward",
+              "kind": "one",
+              "rewards": [
+                {
+                  "name": "Crimson Archon Shard",
+                  "chance": 3.33
+                },
+                {
+                  "name": "Azure Archon Shard",
+                  "chance": 3.33
+                },
+                {
+                  "name": "Amber Archon Shard",
+                  "chance": 3.33
+                },
+                {
+                  "name": "Forma",
+                  "chance": 16.88
+                },
+                {
+                  "name": "Vosfor",
+                  "qty": 200,
+                  "chance": 16.88
+                },
+                {
+                  "name": "3 Day Affinity Booster",
+                  "chance": 5.63
+                },
+                {
+                  "name": "3 Day Resource Drop Chance Booster",
+                  "chance": 5.63
+                },
+                {
+                  "name": "3 Day Resource Booster",
+                  "chance": 5.63
+                },
+                {
+                  "name": "3 Day Credit Booster",
+                  "chance": 5.63
+                },
+                {
+                  "name": "Melee Riven Mod",
+                  "chance": 11.81
+                },
+                {
+                  "name": "Pistol Riven Mod",
+                  "chance": 8.44
+                },
+                {
+                  "name": "Rifle Riven Mod",
+                  "chance": 8.44
+                },
+                {
+                  "name": "Shotgun Riven Mod",
+                  "chance": 5.06
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weekly.natahgasa": {
+      "tabs": [
+        {
+          "id": "main",
+          "groups": [
+            {
+              "rewards": [
+                {
+                  "name": "Veiled Riven Cipher"
+                },
+                {
+                  "name": "Umbra Forma"
+                },
+                {
+                  "name": "3 Day Affinity Booster"
+                },
+                {
+                  "name": "Exilus Weapon Adapter"
+                },
+                {
+                  "name": "Violet Archon Shard",
+                  "note": "Color rotates weekly"
+                },
+                {
+                  "name": "Tauforged Azure Archon Shard",
+                  "note": "Color rotates weekly"
+                },
+                {
+                  "name": "5 X Vosfor Cache"
+                },
+                {
+                  "name": "100.000 Kuva"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
