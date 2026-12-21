@@ -1,0 +1,85 @@
+// Rewards for weekly.archonhunt
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "id": "guaranteed",
+          "label": "Guaranteed",
+          "note": "80% regular, 20% Tauforged (+20% per miss)",
+          "rewards": [
+            {
+              "name": "Crimson Archon Shard",
+              "note": "Archon Amar",
+              "when": "archon.amar"
+            },
+            {
+              "name": "Amber Archon Shard",
+              "note": "Archon Nira",
+              "when": "archon.nira"
+            },
+            {
+              "name": "Azure Archon Shard",
+              "note": "Archon Boreal",
+              "when": "archon.boreal"
+            }
+          ]
+        },
+        {
+          "id": "pool",
+          "label": "Reward pool",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Ayatan Anasa Sculpture"
+            },
+            {
+              "name": "Endo",
+              "qty": 8000
+            },
+            {
+              "name": "Kuva",
+              "qty": 12000
+            },
+            {
+              "name": "Riven Mod",
+              "options": [
+                "Rifle",
+                "Pistol",
+                "Shotgun",
+                "Melee",
+                "Zaw",
+                "Kitgun"
+              ]
+            },
+            {
+              "name": "Forma"
+            },
+            {
+              "name": "Exilus Warframe Adapter"
+            },
+            {
+              "name": "Orokin Reactor Blueprint"
+            },
+            {
+              "name": "Orokin Catalyst Blueprint"
+            },
+            {
+              "name": "3 Day Affinity Booster"
+            },
+            {
+              "name": "3 Day Resource Drop Chance Booster"
+            },
+            {
+              "name": "3 Day Mod Drop Chance Booster"
+            },
+            {
+              "name": "Legendary Core"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

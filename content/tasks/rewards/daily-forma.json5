@@ -1,0 +1,17 @@
+// Rewards for daily.forma
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Forma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

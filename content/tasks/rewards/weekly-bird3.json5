@@ -1,0 +1,23 @@
+// Rewards for weekly.bird3
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Archon Shard",
+              "options": [
+                "Crimson",
+                "Amber",
+                "Azure"
+              ],
+              "note": "Color rotates weekly, Cavia Rank 5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

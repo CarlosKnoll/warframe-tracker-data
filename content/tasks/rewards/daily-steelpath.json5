@@ -1,0 +1,18 @@
+// Rewards for daily.steelpath
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Steel Essence",
+              "qty": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

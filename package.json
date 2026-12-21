@@ -1,0 +1,20 @@
+{
+  "name": "warframe-tracker-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Versioned content for Warframe Tracker clients",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run validate && npm test && npm run build"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "json5": "^2.2.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

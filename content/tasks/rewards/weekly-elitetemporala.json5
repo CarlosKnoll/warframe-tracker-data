@@ -1,0 +1,184 @@
+// Rewards for weekly.elitetemporala
+{
+  "tabs": [
+    {
+      "id": "silver",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Arcane Escapist",
+              "chance": 8.76
+            },
+            {
+              "name": "Arcane Hot Shot",
+              "chance": 8.76
+            },
+            {
+              "name": "Arcane Universal Fallout",
+              "chance": 8.76
+            },
+            {
+              "name": "Elemental Vice",
+              "chance": 13.14
+            },
+            {
+              "name": "Crimson Archon Shard",
+              "chance": 15.33
+            },
+            {
+              "name": "Azure Archon Shard",
+              "chance": 15.33
+            },
+            {
+              "name": "Amber Archon Shard",
+              "chance": 15.33
+            },
+            {
+              "name": "Tauforged Crimson Archon Shard",
+              "chance": 3.65
+            },
+            {
+              "name": "Tauforged Azure Archon Shard",
+              "chance": 3.65
+            },
+            {
+              "name": "Tauforged Amber Archon Shard",
+              "chance": 3.65
+            },
+            {
+              "name": "Omni Forma Blueprint",
+              "chance": 3.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Arcane Escapist",
+              "chance": 8.51
+            },
+            {
+              "name": "Arcane Hot Shot",
+              "chance": 8.51
+            },
+            {
+              "name": "Arcane Universal Fallout",
+              "chance": 8.51
+            },
+            {
+              "name": "Elemental Vice",
+              "chance": 2.84
+            },
+            {
+              "name": "Crimson Archon Shard",
+              "chance": 7.45
+            },
+            {
+              "name": "Azure Archon Shard",
+              "chance": 7.45
+            },
+            {
+              "name": "Amber Archon Shard",
+              "chance": 7.45
+            },
+            {
+              "name": "Tauforged Crimson Archon Shard",
+              "chance": 4.84
+            },
+            {
+              "name": "Tauforged Azure Archon Shard",
+              "chance": 4.84
+            },
+            {
+              "name": "Tauforged Amber Archon Shard",
+              "chance": 4.84
+            },
+            {
+              "name": "Emerald Archon Shard",
+              "chance": 5.59
+            },
+            {
+              "name": "Topaz Archon Shard",
+              "chance": 5.59
+            },
+            {
+              "name": "Violet Archon Shard",
+              "chance": 5.59
+            },
+            {
+              "name": "Tauforged Emerald Archon Shard",
+              "chance": 3.64
+            },
+            {
+              "name": "Tauforged Topaz Archon Shard",
+              "chance": 3.64
+            },
+            {
+              "name": "Tauforged Violet Archon Shard",
+              "chance": 3.64
+            },
+            {
+              "name": "Omni Forma",
+              "chance": 7.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legendary",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Arcane Escapist",
+              "chance": 13.66
+            },
+            {
+              "name": "Arcane Hot Shot",
+              "chance": 13.66
+            },
+            {
+              "name": "Arcane Universal Fallout",
+              "chance": 13.66
+            },
+            {
+              "name": "Tauforged Crimson Archon Shard",
+              "chance": 9.11
+            },
+            {
+              "name": "Tauforged Azure Archon Shard",
+              "chance": 9.11
+            },
+            {
+              "name": "Tauforged Amber Archon Shard",
+              "chance": 9.11
+            },
+            {
+              "name": "Tauforged Emerald Archon Shard",
+              "chance": 6.83
+            },
+            {
+              "name": "Tauforged Topaz Archon Shard",
+              "chance": 6.83
+            },
+            {
+              "name": "Tauforged Violet Archon Shard",
+              "chance": 6.83
+            },
+            {
+              "name": "Omni Forma",
+              "chance": 11.2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

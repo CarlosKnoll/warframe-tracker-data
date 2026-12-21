@@ -1,0 +1,68 @@
+// Rewards for weekly.teshin
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "id": "weekly-offer",
+          "label": "Weekly rotating offer",
+          "kind": "one",
+          "live": "teshin.rotation",
+          "liveOnly": true,
+          "rewards": [
+            {
+              "name": "Umbra Forma Blueprint"
+            },
+            {
+              "name": "Kuva",
+              "qty": 50000
+            },
+            {
+              "name": "Forma",
+              "qty": 3
+            },
+            {
+              "name": "Endo",
+              "qty": 30000
+            },
+            {
+              "name": "Riven Mod",
+              "options": [
+                "Rifle",
+                "Zaw",
+                "Kitgun",
+                "Shotgun"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evergreen",
+          "label": "Always available",
+          "rewards": [
+            {
+              "name": "Veiled Riven Cipher"
+            },
+            {
+              "name": "Kuva",
+              "qty": 10000
+            },
+            {
+              "name": "Primary Arcane Adapter"
+            },
+            {
+              "name": "Secondary Arcane Adapter"
+            },
+            {
+              "name": "Stance Forma Blueprint"
+            },
+            {
+              "name": "Relic Pack"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

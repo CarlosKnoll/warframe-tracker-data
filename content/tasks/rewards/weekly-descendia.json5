@@ -1,0 +1,216 @@
+// Rewards for weekly.descendia
+{
+  "tabs": [
+    {
+      "id": "sp",
+      "groups": [
+        {
+          "id": "steel-essence",
+          "label": "Steel Essence",
+          "rewards": [
+            {
+              "name": "Steel Essence",
+              "qty": 25
+            }
+          ]
+        },
+        {
+          "id": "weekly-floor21",
+          "label": "This week, on Steel Path Infernum 21",
+          "rewards":[
+            {
+              "name": "Eidolon Lens Blueprint",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "id": "uncommon",
+          "label": "Uncommon",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Forma Blueprint",
+              "chance": 7.14
+            },
+            {
+              "name": "Melee Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Pistol Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Rifle Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Shotgun Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Zaw Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Kitgun Riven Mod",
+              "chance": 7.14
+            },
+            {
+              "name": "Primary Arcane Adapter",
+              "chance": 7.14
+            },
+            {
+              "name": "Secondary Arcane Adapter",
+              "chance": 7.14
+            },
+            {
+              "name": "Melee Arcane Adapter",
+              "chance": 7.14
+            },
+            {
+              "name": "Amp Arcane Adapter",
+              "chance": 7.14
+            },
+            {
+              "name": "3 Day Affinity Booster",
+              "chance": 7.14
+            },
+            {
+              "name": "3 Day Resource Drop Chance Booster",
+              "chance": 7.14
+            },
+            {
+              "name": "3 Day Mod Drop Chance Booster",
+              "chance": 7.14
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "label": "Rare",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Orokin Catalyst Blueprint",
+              "chance": 19.36
+            },
+            {
+              "name": "Orokin Reactor Blueprint",
+              "chance": 19.36
+            },
+            {
+              "name": "Omni Forma Blueprint",
+              "chance": 19.36
+            },
+            {
+              "name": "Eidolon Lens Blueprint",
+              "chance": 19.36
+            },
+            {
+              "name": "Crimson Archon Shard",
+              "chance": 7.52
+            },
+            {
+              "name": "Azure Archon Shard",
+              "chance": 7.52
+            },
+            {
+              "name": "Amber Archon Shard",
+              "chance": 7.52
+            }
+          ]
+        },
+        {
+          "id": "arcane",
+          "label": "Arcane (Infernum 6 and 13)",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Arcane Enhancement",
+              "options": [
+                "Primary Bulwark",
+                "Melee Careen",
+                "Primary Overcharge",
+                "Arcane Expertise",
+                "Arcane Persistence",
+                "Arcane Circumvent",
+                "Secondary Irradiate",
+                "Arcane Concentration",
+                "Primary Debilitate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arcane-triple",
+          "label": "Triple arcane (Infernum 20)",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Arcane Enhancement",
+              "qty": 3,
+              "options": [
+                "Primary Bulwark",
+                "Melee Careen",
+                "Primary Overcharge",
+                "Arcane Expertise",
+                "Arcane Persistence",
+                "Arcane Circumvent",
+                "Secondary Irradiate",
+                "Arcane Concentration",
+                "Primary Debilitate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normal",
+      "groups": [
+        {
+          "id": "arcane-triple",
+          "label": "Triple arcane (Infernum 20)",
+          "kind": "one",
+          "rewards": [
+            {
+              "name": "Arcane Enhancement",
+              "qty": 3,
+              "options": [
+                "Arcane Consequence",
+                "Arcane Ice",
+                "Arcane Momentum",
+                "Arcane Nullifier",
+                "Arcane Tempo",
+                "Arcane Warmth",
+                "Arcane Deflection",
+                "Arcane Healing",
+                "Arcane Resistance",
+                "Arcane Victory",
+                "Arcane Acceleration",
+                "Arcane Agility",
+                "Arcane Awakening",
+                "Arcane Eruption",
+                "Arcane Phantasm",
+                "Arcane Strike",
+                "Arcane Precision",
+                "Arcane Pulse",
+                "Arcane Ultimatum",
+                "Arcane Trickery",
+                "Arcane Velocity",
+                "Arcane Arachne",
+                "Arcane Avenger",
+                "Arcane Fury",
+                "Arcane Rage",
+                "Arcane Aegis",
+                "Arcane Guardian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

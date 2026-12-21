@@ -1,0 +1,36 @@
+// Rewards for weekly.ironwake
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Riven Mod",
+              "qty": 2
+            },
+            {
+              "name": "Riven Transmuter"
+            },
+            {
+              "name": "Veiled Riven Cipher"
+            },
+            {
+              "name": "Kuva",
+              "qty": 35000
+            },
+            {
+              "name": "Endo",
+              "qty": 6000
+            },
+            {
+              "name": "Credits",
+              "qty": 150000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

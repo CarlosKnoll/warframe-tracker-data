@@ -1,0 +1,18 @@
+// Rewards for weekly.yonta
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Kuva",
+              "qty": 35000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

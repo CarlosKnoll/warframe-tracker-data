@@ -1,0 +1,77 @@
+// Rewards for weekly.acrithis
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "id": "weekly-rotation",
+          "label": "Weekly rotation",
+          "note": "Five of these each week",
+          "rewards": [
+            {
+              "name": "Orokin Reactor Blueprint"
+            },
+            {
+              "name": "Orokin Catalyst Blueprint"
+            },
+            {
+              "name": "Exilus Warframe Adapter"
+            },
+            {
+              "name": "Exilus Weapon Adapter"
+            },
+            {
+              "name": "Primary Arcane Adapter"
+            },
+            {
+              "name": "Secondary Arcane Adapter"
+            },
+            {
+              "name": "Forma Blueprint"
+            },
+            {
+              "name": "Riven Mod",
+              "options": [
+                "Rifle",
+                "Pistol",
+                "Melee",
+                "Zaw",
+                "Kitgun",
+                "Shotgun",
+                "Companion Weapon"
+              ]
+            },
+            {
+              "name": "Kuva",
+              "qty": 10000
+            }
+          ]
+        },
+        {
+          "id": "daily-arcane",
+          "label": "Daily arcane",
+          "rewards": [
+            {
+              "name": "Duviri Arcane",
+              "options": [
+                "Arcane Intention",
+                "Arcane Power Ramp",
+                "Arcane Reaper",
+                "Longbow Sharpshot",
+                "Primary Blight",
+                "Primary Exhilarate",
+                "Primary Obstruct",
+                "Shotgun Vendetta",
+                "Akimbo Slip Shot",
+                "Secondary Shiver",
+                "Secondary Outburst",
+                "Magus Aggress"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

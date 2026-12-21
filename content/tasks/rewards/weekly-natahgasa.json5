@@ -1,0 +1,58 @@
+// Rewards for weekly.natahgasa
+// Possible shard colors are listed; the current rotation is not confirmed.
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Veiled Riven Cipher"
+            },
+            {
+              "name": "Umbra Forma"
+            },
+            {
+              "name": "3 Day Affinity Booster"
+            },
+            {
+              "name": "Exilus Weapon Adapter"
+            },
+            {
+              "name": "Violet Archon Shard",
+              "note": "Color rotates weekly"
+            },
+            {
+              "name": "Tauforged Azure Archon Shard",
+              "note": "Color rotates weekly"
+            },
+            {
+              "name": "5 X Vosfor Cache"
+            },
+            {
+              "name": "100.000 Kuva"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+// Possible rewards, noted from in-game rotations so far:
+// Veiled Riven Cypher
+// Riven Splicer
+// Omni Forma
+// 3 Day Mod Drop Chance Booster
+// Archgun Arcane Adapter
+// Tauforged Amber Archon Shard
+// Topaz Archon Shard
+// 5 X Vosfor Cache
+// 5 X Kuva X 20.000
+// ---
+// Umbra Forma
+// 3 Day Affinity Booster
+// Exilus Weapon Adapter
+// Tauforged Azure Archon Shard
+// Violet Archon Shard

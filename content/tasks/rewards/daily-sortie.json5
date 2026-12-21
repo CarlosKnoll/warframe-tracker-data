@@ -1,0 +1,84 @@
+// Rewards for daily.sortie
+{
+  "tabs": [
+    {
+      "id": "main",
+      "groups": [
+        {
+          "rewards": [
+            {
+              "name": "Ayatan Anasa Sculpture",
+              "chance": 28
+            },
+            {
+              "name": "Endo",
+              "qty": 4000,
+              "chance": 12
+            },
+            {
+              "name": "Kuva",
+              "qty": 6000,
+              "chance": 12
+            },
+            {
+              "name": "Melee Riven Mod",
+              "chance": 9.8
+            },
+            {
+              "name": "Rifle Riven Mod",
+              "chance": 7
+            },
+            {
+              "name": "Pistol Riven Mod",
+              "chance": 7
+            },
+            {
+              "name": "3 Day Affinity Booster",
+              "chance": 3.27
+            },
+            {
+              "name": "3 Day Resource Drop Chance Booster",
+              "chance": 3.27
+            },
+            {
+              "name": "3 Day Mod Drop Chance Booster",
+              "chance": 3.27
+            },
+            {
+              "name": "Forma",
+              "chance": 2.5
+            },
+            {
+              "name": "Exilus Warframe Adapter",
+              "chance": 2.5
+            },
+            {
+              "name": "Orokin Reactor Blueprint",
+              "chance": 2.5
+            },
+            {
+              "name": "Orokin Catalyst Blueprint",
+              "chance": 2.5
+            },
+            {
+              "name": "Shotgun Riven Mod",
+              "chance": 2.2
+            },
+            {
+              "name": "Zaw Riven Mod",
+              "chance": 1
+            },
+            {
+              "name": "Kitgun Riven Mod",
+              "chance": 1
+            },
+            {
+              "name": "Legendary Core",
+              "chance": 0.19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
