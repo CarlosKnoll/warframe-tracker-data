@@ -1,0 +1,31 @@
+// Shared task card icon priority. Earlier names cycle first.
+// Match canonical reward names, ignoring case. Live results replace static pools.
+{
+  "names": [
+    "Tauforged Archon Shard",
+    "Tauforged Crimson Archon Shard",
+    "Tauforged Amber Archon Shard",
+    "Tauforged Azure Archon Shard",
+    "Tauforged Emerald Archon Shard",
+    "Tauforged Topaz Archon Shard",
+    "Tauforged Violet Archon Shard",
+    "Archon Shard",
+    "Crimson Archon Shard",
+    "Amber Archon Shard",
+    "Azure Archon Shard",
+    "Emerald Archon Shard",
+    "Topaz Archon Shard",
+    "Violet Archon Shard",
+    "Umbra Forma",
+    "Umbra Forma Blueprint",
+    "Riven Splicer",
+    "Omni Forma",
+    "Omni Forma Blueprint",
+    "Orokin Reactor",
+    "Orokin Reactor Blueprint",
+    "Orokin Catalyst",
+    "Orokin Catalyst Blueprint",
+    "Eidolon Lens",
+    "Eidolon Lens Blueprint"
+  ]
+}

@@ -5,6 +5,19 @@
       "id": "main",
       "groups": [
         {
+          "id": "current-week",
+          "label": "This week",
+          // Add only confirmed current rewards here. Assign cardOrder to each
+          // reward to include it in the card icon cycle. Leave empty if unknown.
+          "rewards": [
+            {name: "Orokin Catalyst Blueprint", cardOrder: 0},
+            {name: "Shotgun Riven Mod", cardOrder: 1},
+            {name: "Rifle Riven Mod", cardOrder: 2},
+            {name: "Pistol Riven Mod", cardOrder: 3},
+            {name: "Kuva", qty: 10000, cardOrder: 4}
+          ]
+        },
+        {
           "id": "weekly-rotation",
           "label": "Weekly rotation",
           "note": "Five of these each week",

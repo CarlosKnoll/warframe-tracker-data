@@ -18,6 +18,7 @@ A shared, application-independent source of curated Warframe Tracker content. Th
 | --- | --- |
 | `content/tasks/catalog.json5` | Built-in task definitions, localization references and default card order |
 | `content/tasks/rewards/*.json5` | One reward definition per task |
+| `content/tasks/icon-priority.json5` | Shared task card reward icon priority |
 | `schemas/` | JSON Schema contracts for the catalog, rewards and manifest |
 | `scripts/content.mjs` | Parsing, validation, consistency checks and output generation |
 | `scripts/validate.mjs` and `scripts/build.mjs` | Command-line entry points |
@@ -78,6 +79,7 @@ The `releases` branch contains paths such as
 v1/manifest.json
 v1/revisions/<source-commit>/tasks/catalog.json
 v1/revisions/<source-commit>/tasks/rewards.json
+v1/revisions/<source-commit>/tasks/icon-priority.json
 ```
 
 The manifest identifies the schema, source commit and revision-specific files. Paths in `files` are relative to the directory containing the manifest.
@@ -89,7 +91,8 @@ The manifest identifies the schema, source commit and revision-specific files. P
   "sourceCommit": "<source-commit>",
   "files": {
     "catalog": "revisions/<source-commit>/tasks/catalog.json",
-    "rewards": "revisions/<source-commit>/tasks/rewards.json"
+    "rewards": "revisions/<source-commit>/tasks/rewards.json",
+    "iconPriority": "revisions/<source-commit>/tasks/icon-priority.json"
   }
 }
 ```
@@ -99,6 +102,8 @@ Clients can discover the current v1 manifest at
 
 A client should load all files referenced by one manifest, validate them and cache the complete revision before applying it. Keep the previous valid revision or bundled defaults if an update fails. Merge built-in tasks by ID while preserving user completion state and custom tasks. Application integration is a separate change.
 
+The optional `iconPriority` file contains an ordered `names` array of canonical reward names. Clients may use it to cycle matching icons, considering live rewards when available and using manual entries as a fallback. Older v1 manifests may omit the file.
+
 ## Versioning decisions
 
 - The package version controls publication. Application versions, content revisions and schema versions advance independently.
@@ -106,6 +111,10 @@ A client should load all files referenced by one manifest, validate them and cac
 - `v1` is the content contract. Compatible corrections and additions can publish another v1 revision.
 - Changes that older clients cannot interpret require a new contract version or an explicitly coordinated compatibility strategy. Keep older publication paths available while supported clients use them.
 - New fields or live identifiers require checking older clients and schemas before publication. The current schema rejects unknown fields and unsupported live identifiers.
+
+## Manual updates
+
+See the [manual updates guide](manual-updates.md) for the tasks and rewards that need review, how to edit them, and how to publish changes.
 
 ## Extending the repository
 

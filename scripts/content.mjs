@@ -17,7 +17,7 @@ ajv.addFormat('date', {
     return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
   }
 });
-const validators = Object.fromEntries(['tasks', 'rewards', 'manifest'].map(name => [
+const validators = Object.fromEntries(['tasks', 'rewards', 'manifest', 'icon-priority'].map(name => [
   name, ajv.compile(readJson(path.join(root, 'schemas', name + '.schema.json')))
 ]));
 
@@ -64,6 +64,14 @@ export function validateDataset(catalog, rewards) {
     if (ids.has(task.id)) throw new Error('Duplicate task ID: ' + task.id);
     if (orders.has(task.sortOrder)) throw new Error('Duplicate sortOrder: ' + task.sortOrder);
     if (!task.id.startsWith(task.tier + '.')) throw new Error('Tier does not match ID: ' + task.id);
+    const cardOrders = new Set();
+    for (const tab of rewards.rewards[task.id]?.tabs ?? []) {
+      for (const group of tab.groups) for (const row of group.rewards) {
+        if (row.cardOrder == null) continue;
+        if (cardOrders.has(row.cardOrder)) throw new Error('Duplicate cardOrder in ' + task.id + ': ' + row.cardOrder);
+        cardOrders.add(row.cardOrder);
+      }
+    }
     ids.add(task.id);
     orders.add(task.sortOrder);
     if (!Object.hasOwn(rewards.rewards, task.id)) throw new Error('Missing rewards: ' + task.id);
@@ -73,7 +81,16 @@ export function validateDataset(catalog, rewards) {
   }
 }
 
+export function loadIconPriority() {
+  const priority = readJson5(path.join(root, 'content', 'tasks', 'icon-priority.json5'));
+  validateDocument('icon-priority', priority);
+  const names = priority.names.map(name => name.toLowerCase());
+  if (new Set(names).size !== names.length) throw new Error('Duplicate icon priority name');
+  return priority;
+}
+
 export function loadDataset() {
+  loadIconPriority();
   const directory = path.join(root, 'content', 'tasks', 'rewards');
   const catalog = readJson5(path.join(root, 'content', 'tasks', 'catalog.json5'));
   const rewards = { rewards: {} };
@@ -97,7 +114,8 @@ export function makeManifest(revision, sourceCommit = null) {
     schemaVersion: 1, revision, sourceCommit,
     files: {
       catalog: 'revisions/' + revision + '/tasks/catalog.json',
-      rewards: 'revisions/' + revision + '/tasks/rewards.json'
+      rewards: 'revisions/' + revision + '/tasks/rewards.json',
+      iconPriority: 'revisions/' + revision + '/tasks/icon-priority.json'
     }
   };
   validateDocument('manifest', manifest);
@@ -113,6 +131,7 @@ export async function writeDataset(output, revision, sourceCommit = null) {
   const write = (file, data) => writeFile(file, JSON.stringify(data, null, 2) + '\n', 'utf8');
   await write(path.join(dataDir, 'catalog.json'), catalog);
   await write(path.join(dataDir, 'rewards.json'), rewards);
+  await write(path.join(dataDir, 'icon-priority.json'), loadIconPriority());
   await write(path.join(versionDir, 'manifest.json'), manifest);
   return manifest;
 }

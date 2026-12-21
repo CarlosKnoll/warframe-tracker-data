@@ -123,6 +123,11 @@
                                 "archon.boreal"
                               ]
                             },
+                            "cardOrder": {
+                              "type": "integer",
+                              "minimum": 0,
+                              "description": "Optional position in the task card icon cycle."
+                            },
                             "icon": {
                               "type": "string",
                               "minLength": 1

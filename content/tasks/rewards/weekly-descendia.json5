@@ -20,7 +20,8 @@
           "rewards":[
             {
               "name": "Eidolon Lens Blueprint",
-              "qty": 1
+              "qty": 1,
+              "cardOrder": 0
             }
           ]
         },

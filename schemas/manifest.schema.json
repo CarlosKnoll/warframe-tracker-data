@@ -31,6 +31,10 @@
         "rewards": {
           "type": "string",
           "minLength": 1
+        },
+        "iconPriority": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [

@@ -11,7 +11,8 @@
               "name": "Veiled Riven Cipher"
             },
             {
-              "name": "Umbra Forma"
+              "name": "Umbra Forma",
+              "cardOrder": 2
             },
             {
               "name": "3 Day Affinity Booster"
@@ -21,10 +22,12 @@
             },
             {
               "name": "Violet Archon Shard",
+              "cardOrder": 1,
               "note": "Color rotates weekly"
             },
             {
               "name": "Tauforged Azure Archon Shard",
+              "cardOrder": 0,
               "note": "Color rotates weekly"
             },
             {

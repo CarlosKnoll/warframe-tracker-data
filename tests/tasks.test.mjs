@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { loadDataset, makeManifest, validateDataset, validateDocument, writeDataset } from '../scripts/content.mjs';
+import { loadDataset, loadIconPriority, makeManifest, validateDataset, validateDocument, writeDataset } from '../scripts/content.mjs';
 
 test('the authored catalog and reward definitions agree', () => {
   const { catalog, rewards } = loadDataset();
@@ -93,4 +93,24 @@ test('lastUpdated is optional and must be a real ISO calendar date', () => {
     task.lastUpdated = date;
     assert.throws(() => validateDocument('tasks', catalog), /tasks:/);
   }
+});
+
+test('card icon orders are nonnegative and unique within a task', () => {
+  const { catalog, rewards } = loadDataset();
+  const rows = rewards.rewards['weekly.natahgasa'].tabs.flatMap(tab =>
+    tab.groups.flatMap(group => group.rewards));
+  const marked = rows.filter(row => row.cardOrder != null);
+  assert.equal(marked.length, 3);
+  marked[1].cardOrder = marked[0].cardOrder;
+  assert.throws(() => validateDataset(catalog, rewards), /Duplicate cardOrder/);
+  marked[1].cardOrder = -1;
+  assert.throws(() => validateDataset(catalog, rewards), /rewards:/);
+});
+
+test('the shared icon priority is published with unique names', () => {
+  const priority = loadIconPriority();
+  assert.ok(priority.names.includes('Umbra Forma'));
+  assert.equal(new Set(priority.names.map(name => name.toLowerCase())).size, priority.names.length);
+  assert.equal(makeManifest('local').files.iconPriority, 'revisions/local/tasks/icon-priority.json');
+  assert.throws(() => validateDocument('icon-priority', { names: ['Kuva', 'Kuva'] }), /icon-priority:/);
 });
