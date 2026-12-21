@@ -101,7 +101,7 @@
     {
       "id": "weekly.descendia",
       "tier": "weekly",
-      "group": "archon",
+      "group": "standard",
       "subgroup": null,
       "pulsesCost": null,
       "labelKey": "tabs.tasks.ui.weeklies.descendia.label",
@@ -109,9 +109,8 @@
       "liveData": null,
       "icon": null,
       "iconCycle": true,
-      "shards": "potential",
-      "tone": "maybe",
-      "sortOrder": 16,
+      "shards": "dynamic",
+      "sortOrder": 8,
       "lastUpdated": "2026-12-19"
     },
     {
@@ -125,7 +124,7 @@
       "liveData": "archonHunt",
       "icon": null,
       "shards": "guaranteed",
-      "sortOrder": 9
+      "sortOrder": 10
     },
     {
       "id": "weekly.calendar",
@@ -138,7 +137,7 @@
       "liveData": "calendar",
       "icon": null,
       "shards": "dynamic",
-      "sortOrder": 8
+      "sortOrder": 9
     },
     {
       "id": "weekly.bird3",
@@ -152,7 +151,7 @@
       "icon": null,
       "iconCycle": true,
       "shards": "guaranteed",
-      "sortOrder": 10,
+      "sortOrder": 11,
       "lastUpdated": "2026-12-19"
     },
     {
@@ -167,7 +166,7 @@
       "icon": null,
       "iconCycle": true,
       "shards": "potential",
-      "sortOrder": 11,
+      "sortOrder": 12,
     },
     {
       "id": "weekly.elitedeepa",
@@ -181,7 +180,7 @@
       "icon": null,
       "iconCycle": true,
       "shards": "potential",
-      "sortOrder": 12
+      "sortOrder": 13
     },
     {
       "id": "weekly.elitetemporala",
@@ -195,7 +194,7 @@
       "icon": null,
       "iconCycle": true,
       "shards": "potential",
-      "sortOrder": 13
+      "sortOrder": 14
     },
     {
       "id": "weekly.icebind",
@@ -211,7 +210,7 @@
       "shards": "potential",
       "badge": "cryobell",
       "cryobells": 3,
-      "sortOrder": 14,
+      "sortOrder": 15,
     },
     {
       "id": "weekly.natahgasa",
@@ -225,7 +224,7 @@
       "icon": null,
       "iconCycle": true,
       "shards": "guaranteed",
-      "sortOrder": 15,
+      "sortOrder": 16,
       "lastUpdated": "2026-12-19"
     }
   ]

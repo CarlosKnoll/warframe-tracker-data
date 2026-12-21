@@ -2,6 +2,10 @@
 
 A shared, application-independent source of curated Warframe Tracker content. The first dataset contains built-in Tasks and their rewards. The repository is intended to grow to cover other declarative datasets, such as vendors, when their contracts are defined.
 
+## Manual updates
+
+See the [manual updates guide](manual-updates.md) for the tasks and rewards not available from public APIs, how to edit them, and how to publish changes.
+
 ## Purpose and boundaries
 
 - `content/` is the editable source of truth. JSON5 allows comments, TODOs and trailing commas.
@@ -111,10 +115,6 @@ The optional `iconPriority` file contains an ordered `names` array of canonical 
 - `v1` is the content contract. Compatible corrections and additions can publish another v1 revision.
 - Changes that older clients cannot interpret require a new contract version or an explicitly coordinated compatibility strategy. Keep older publication paths available while supported clients use them.
 - New fields or live identifiers require checking older clients and schemas before publication. The current schema rejects unknown fields and unsupported live identifiers.
-
-## Manual updates
-
-See the [manual updates guide](manual-updates.md) for the tasks and rewards that need review, how to edit them, and how to publish changes.
 
 ## Extending the repository
 

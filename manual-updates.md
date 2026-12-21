@@ -31,6 +31,10 @@ The shared priority list lives in `content/tasks/icon-priority.json5`. Earlier c
 
 Add `cardOrder` to a reward row to set its position in the fallback cycle. Start at 0 and use a unique order within the task. Rows in the `current-week` group can also serve as manual entries.
 
+## Descendia classification
+
+Descendia uses its manually entered `weekly-floor21` reward to determine its category. A shard makes it an Archon task. Any other reward, or an unknown reward, uses the standard weekly category. The other rare-tier rewards do not affect the category.
+
 ## Validate and publish
 
 From the repository root, using Node.js 22 or newer

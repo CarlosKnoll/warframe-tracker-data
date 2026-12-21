@@ -114,3 +114,13 @@ test('the shared icon priority is published with unique names', () => {
   assert.equal(makeManifest('local').files.iconPriority, 'revisions/local/tasks/icon-priority.json');
   assert.throws(() => validateDocument('icon-priority', { names: ['Kuva', 'Kuva'] }), /icon-priority:/);
 });
+
+test('Descendia sits between standard and archon tasks', () => {
+  const { catalog } = loadDataset();
+  const byId = Object.fromEntries(catalog.tasks.map(task => [task.id, task]));
+  assert.equal(byId['weekly.teshin'].sortOrder, 7);
+  assert.equal(byId['weekly.descendia'].sortOrder, 8);
+  assert.equal(byId['weekly.descendia'].shards, 'dynamic');
+  assert.equal(byId['weekly.calendar'].sortOrder, 9);
+  assert.equal(byId['weekly.archonhunt'].sortOrder, 10);
+});
