@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "revision": "9f7bc1066f02249660d3efe8a69a8c10c7f9d8f3",
-  "sourceCommit": "9f7bc1066f02249660d3efe8a69a8c10c7f9d8f3",
+  "revision": "9984b4a36e8c63a1e85ee6187adcbd6ec72b4efa",
+  "sourceCommit": "9984b4a36e8c63a1e85ee6187adcbd6ec72b4efa",
   "files": {
-    "catalog": "revisions/9f7bc1066f02249660d3efe8a69a8c10c7f9d8f3/tasks/catalog.json",
-    "rewards": "revisions/9f7bc1066f02249660d3efe8a69a8c10c7f9d8f3/tasks/rewards.json",
-    "iconPriority": "revisions/9f7bc1066f02249660d3efe8a69a8c10c7f9d8f3/tasks/icon-priority.json"
+    "catalog": "revisions/9984b4a36e8c63a1e85ee6187adcbd6ec72b4efa/tasks/catalog.json",
+    "rewards": "revisions/9984b4a36e8c63a1e85ee6187adcbd6ec72b4efa/tasks/rewards.json",
+    "iconPriority": "revisions/9984b4a36e8c63a1e85ee6187adcbd6ec72b4efa/tasks/icon-priority.json"
   }
 }
