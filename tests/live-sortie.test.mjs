@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sortieSlot } from '../scripts/live/sortie/slot.mjs';
-import { decideResult, fetchSortie, fingerprints, normalizeSortie, planCollection, sha256 } from '../scripts/live/sortie/collector.mjs';
+import { LANGUAGES, decideResult, fetchSortie, fingerprints, normalizeSortie, planCollection, sha256 } from '../scripts/live/sortie/collector.mjs';
 
 const ms = s => Date.parse(s);
 const now = ms('2026-12-28T17:05:00Z');
 const raw = n => ({ expiry: '2099-01-01T00:00:00Z', variants: [1, 2, 3].map(i =>
   ({ node: 'Node ' + i + ':' + n, missionType: 'Capture', modifier: 'Modifier' })) });
-const languages = n => ({ en: normalizeSortie(raw(n)), pt: normalizeSortie(raw(n)) });
+const languages = n => Object.fromEntries(LANGUAGES.map(lang => [lang, normalizeSortie(raw(n))]));
 const collect = (time, state, langs, extra = {}) => decideResult({
   now: time, state, plan: planCollection({ now: time, state }), languages: langs, ...extra
 });
@@ -41,9 +41,11 @@ test('updated timestamps cannot make unchanged missions fresh', () => {
   assert.notDeepEqual(fingerprints(languages(1)), fingerprints(languages(2)));
 });
 
-test('one unchanged language holds the entire publication', () => {
+test('one unchanged language holds the entire publication', { skip: LANGUAGES.length < 2 }, () => {
   const initial = collect(now, {}, languages(1)).state;
-  const result = collect(now + 86400000, initial, { en: languages(2).en, pt: languages(1).pt });
+  const mixed = languages(2);
+  mixed[LANGUAGES.at(-1)] = languages(1)[LANGUAGES.at(-1)];
+  const result = collect(now + 86400000, initial, mixed);
   assert.equal(result.publication, undefined);
   assert.equal(result.state.pending.reason, 'unchanged_rotation');
 });
@@ -68,7 +70,8 @@ test('reset delay and malformed responses are handled', async () => {
   const fetched = await fetchSortie(async url => ({
     ok: true, json: async () => raw(url.includes('/pt/') ? 2 : 1)
   }));
-  assert.equal(fetched.pt.variants[0].node, 'Node 1:2');
+  assert.deepEqual(Object.keys(fetched), LANGUAGES);
+  assert.equal(fetched.en.variants[0].node, 'Node 1:1');
   await assert.rejects(fetchSortie(async () => ({
     ok: false, status: 429, headers: new Headers({ 'retry-after': '60' })
   })), err => err.retryAfterMs === 60000);

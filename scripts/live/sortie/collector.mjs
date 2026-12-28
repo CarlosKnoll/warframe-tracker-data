@@ -1,7 +1,8 @@
 import { createHash } from 'node:crypto';
 import { sortieSlot } from './slot.mjs';
+import { LIVE_LANGUAGES } from '../languages.mjs';
 
-export const LANGUAGES = ['en', 'pt'];
+export const LANGUAGES = LIVE_LANGUAGES;
 export const RESET_DELAY_MS = 3 * 60_000;
 const RETRY_LIMIT_MS = 3 * 60 * 60_000;
 const RETRY_DELAYS = [5, 10, 20, 30].map(n => n * 60_000);

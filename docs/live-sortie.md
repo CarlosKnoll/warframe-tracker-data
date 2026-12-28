@@ -2,6 +2,10 @@
 
 The dedicated `live-sortie.yml` workflow publishes only to the orphan `live-data` branch. It does not change `releases`, package versions or the static publication workflow. Static push validation ignores live-only files and its own workflow configuration; pull requests still validate. Static content changes retain their existing triggers. The live workflow does not push to `main`.
 
+## Languages
+
+Edit `scripts/live/languages.json` to choose the API language codes for all live collectors. Keep `en` as the fallback and use unique lowercase codes supported by WarframeStat. Adding a code changes the next collected object; the web app falls back to English until its own locale support is added.
+
 ## Operation
 
 - Run at 12:03 America/Toronto and reconcile every five minutes. GitHub may delay or drop scheduled runs. The reconciliation schedule also recovers missed daily runs.

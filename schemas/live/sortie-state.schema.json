@@ -2,7 +2,9 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "additionalProperties": false,
-  "required": ["pending"],
+  "required": [
+    "pending"
+  ],
   "properties": {
     "accepted": {
       "type": "object",
@@ -23,17 +25,18 @@
         },
         "fingerprints": {
           "type": "object",
-          "additionalProperties": false,
+          "propertyNames": {
+            "pattern": "^[a-z]{2,3}(?:-[a-z]{2,4})?$"
+          },
           "required": [
-            "en",
-            "pt"
+            "en"
           ],
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
           "properties": {
             "en": {
-              "type": "string",
-              "pattern": "^[a-f0-9]{64}$"
-            },
-            "pt": {
               "type": "string",
               "pattern": "^[a-f0-9]{64}$"
             }

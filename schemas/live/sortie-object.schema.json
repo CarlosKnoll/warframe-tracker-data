@@ -12,16 +12,17 @@
     },
     "languages": {
       "type": "object",
-      "additionalProperties": false,
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(?:-[a-z]{2,4})?$"
+      },
       "required": [
-        "en",
-        "pt"
+        "en"
       ],
+      "additionalProperties": {
+        "$ref": "#/$defs/language"
+      },
       "properties": {
         "en": {
-          "$ref": "#/$defs/language"
-        },
-        "pt": {
           "$ref": "#/$defs/language"
         }
       }
