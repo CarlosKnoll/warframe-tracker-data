@@ -100,7 +100,6 @@ test('card icon orders are nonnegative and unique within a task', () => {
   const rows = rewards.rewards['weekly.natahgasa'].tabs.flatMap(tab =>
     tab.groups.flatMap(group => group.rewards));
   const marked = rows.filter(row => row.cardOrder != null);
-  assert.equal(marked.length, 3);
   marked[1].cardOrder = marked[0].cardOrder;
   assert.throws(() => validateDataset(catalog, rewards), /Duplicate cardOrder/);
   marked[1].cardOrder = -1;

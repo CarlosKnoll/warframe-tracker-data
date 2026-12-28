@@ -48,7 +48,7 @@
       "liveData": null,
       "icon": "reward.orokin-reactor",
       "sortOrder": 3,
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "weekly.yonta",
@@ -111,7 +111,7 @@
       "iconCycle": true,
       "shards": "dynamic",
       "sortOrder": 8,
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "weekly.archonhunt",
@@ -152,7 +152,7 @@
       "iconCycle": true,
       "shards": "guaranteed",
       "sortOrder": 11,
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "weekly.netracells",
@@ -225,7 +225,7 @@
       "iconCycle": true,
       "shards": "guaranteed",
       "sortOrder": 16,
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-28"
     }
   ]
 }
