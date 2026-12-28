@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "endpoint": "calendar",
+  "slot": "2026-12-28",
+  "status": "baseline",
+  "validFrom": "2026-12-28T00:00:00.000Z",
+  "validUntil": "2027-01-04T00:00:00.000Z",
+  "hash": "f0a9e992354084b664071c10723df9aa9b07c0b67f49b7a2fbb09f5a7c23fb87",
+  "path": "objects/f0a9e992354084b664071c10723df9aa9b07c0b67f49b7a2fbb09f5a7c23fb87.json"
+}
