@@ -4,7 +4,7 @@ There are datasets curated in this repository with no public endpoint to automat
 
 ## What to review
 
-The catalog lives in [content/tasks/catalog.json5](content/tasks/catalog.json5). Each task has a matching file in [content/tasks/rewards](content/tasks/rewards). The table identifies the areas to check when game data changes. A listed live reference describes a client integration point. Its availability and presentation depend on the application.
+The catalog lives in [content/tasks/catalog.json5](../content/tasks/catalog.json5). Each task has a matching file in [content/tasks/rewards](../content/tasks/rewards). The table identifies the areas to check when game data changes. A listed live reference describes a client integration point. Its availability and presentation depend on the application.
 
 | Task | Curated data to review | Live reference |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ The catalog lives in [content/tasks/catalog.json5](content/tasks/catalog.json5).
 | Natahgasa | Observed vendor rewards, quantities and rotating shard notes | None |
 | Descendia | Current Steel Path Infernum 21 reward | None |
 
-A pool describes possible rewards. It does not establish what is available this week. For example, update the `weekly-floor21` group in [weekly-descendia.json5](content/tasks/rewards/weekly-descendia.json5) only after confirming that week's reward. Comments in the file can record observations and outstanding checks.
+A pool describes possible rewards. It does not establish what is available this week. For example, update the `weekly-floor21` group in [weekly-descendia.json5](../content/tasks/rewards/weekly-descendia.json5) only after confirming that week's reward. Comments in the file can record observations and outstanding checks.
 
 ## Editing source data
 
@@ -23,7 +23,7 @@ A pool describes possible rewards. It does not establish what is available this 
 4. Preserve existing task IDs so clients can retain completion state. If adding a task, choose an unused `sortOrder`, add exactly one matching reward file, and coordinate new localization keys and any client behavior.
 5. Keep JSON5 comments and TODOs in the source. Comments are omitted from published JSON. Use schema-defined fields for information that clients must read.
 
-Reward files contain `tabs`. Each tab contains `groups`, and each group contains a `rewards` array. Reward rows require `name` and may include `qty`, `chance`, `options`, `note`, `when`, `icon` or `live` when applicable. Groups can carry an ID, label and other schema-defined metadata. Preserve IDs used by clients. A `liveOnly` group depends on client support for its live reference. See [the reward schema](schemas/rewards.schema.json) and [the task schema](schemas/tasks.schema.json) for allowed fields and values.
+Reward files contain `tabs`. Each tab contains `groups`, and each group contains a `rewards` array. Reward rows require `name` and may include `qty`, `chance`, `options`, `note`, `when`, `icon` or `live` when applicable. Groups can carry an ID, label and other schema-defined metadata. Preserve IDs used by clients. A `liveOnly` group depends on client support for its live reference. See [the reward schema](../schemas/rewards.schema.json) and [the task schema](../schemas/tasks.schema.json) for allowed fields and values.
 
 ## Card icon priority
 
@@ -46,4 +46,4 @@ npm run check
 
 Review the diff and open a pull request to `main`. Validation checks the schemas, task IDs, unique sort order and matching reward files. It cannot verify game accuracy or confirm a weekly rotation.
 
-Merging a content change alone does not publish it. To publish, bump the version in `package.json` and `package-lock.json` in the same change, then merge after validation. Follow the [publication instructions](README.md#publication) for the workflow and manual dispatch behavior. Clients read generated JSON from the `releases` branch. Never edit `dist/` or generated release files by hand.
+Merging a content change alone does not publish it. To publish, bump the version in `package.json` and `package-lock.json` in the same change, then merge after validation. Follow the [publication instructions](../README.md#publication) for the workflow and manual dispatch behavior. Clients read generated JSON from the `releases` branch. Never edit `dist/` or generated release files by hand.

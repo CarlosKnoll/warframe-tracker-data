@@ -4,7 +4,7 @@ A shared, application-independent source of curated Warframe Tracker content. Th
 
 ## Manual updates
 
-See the [manual updates guide](manual-updates.md) for the tasks and rewards not available from public APIs, how to edit them, and how to publish changes.
+See the [manual updates guide](metadata/manual-updates.md) for the tasks and rewards not available from public APIs, how to edit them, and how to publish changes.
 
 ## Purpose and boundaries
 

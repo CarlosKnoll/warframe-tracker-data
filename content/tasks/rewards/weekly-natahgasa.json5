@@ -11,22 +11,26 @@
               "name": "Veiled Riven Cipher"
             },
             {
-              "name": "Umbra Forma",
-              "cardOrder": 2
+              "name": "Riven Splicer",
+              "cardOrder": 4
             },
             {
-              "name": "3 Day Affinity Booster"
+              "name": "Omni Forma",
+              "cardOrder": 3
             },
             {
-              "name": "Exilus Weapon Adapter"
+              "name": "3 Day Credit Booster"
             },
             {
-              "name": "Violet Archon Shard",
+              "name": "Exilus Warframe Adapter"
+            },
+            {
+              "name": "Crimson Archon Shard",
               "cardOrder": 1,
               "note": "Color rotates weekly"
             },
             {
-              "name": "Tauforged Azure Archon Shard",
+              "name": "Tauforged Crimson Archon Shard",
               "cardOrder": 0,
               "note": "Color rotates weekly"
             },
@@ -59,3 +63,8 @@
 // Exilus Weapon Adapter
 // Tauforged Azure Archon Shard
 // Violet Archon Shard
+// ---
+// 3 Day Credit Booster
+// Exilus Warframe Adapter
+// Tauforged Crimson Archon Shard
+// Crimson Archon Shard

@@ -10,7 +10,7 @@
           // Add only confirmed current rewards here. Assign cardOrder to each
           // reward to include it in the card icon cycle. Leave empty if unknown.
           "rewards": [
-            {"name": "Amber Archon Shard", "cardOrder": 0}
+            {"name": "Crimson Archon Shard", "cardOrder": 0}
           ]
         },
         {
