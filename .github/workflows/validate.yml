@@ -5,6 +5,14 @@ on:
     branches: [main]
   push:
     branches: [main]
+    # Live Sortie has its own validation and publishes to live-data.
+    paths-ignore:
+      - '.github/workflows/live-sortie.yml'
+      - '.github/workflows/validate.yml'
+      - 'scripts/live/**'
+      - 'schemas/live/**'
+      - 'tests/live-sortie.test.mjs'
+      - 'docs/live-sortie.md'
   workflow_dispatch:
 
 jobs:

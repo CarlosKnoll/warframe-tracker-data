@@ -1,0 +1,60 @@
+name: Publish live Sortie
+
+on:
+  schedule:
+    - cron: '3 12 * * *'
+      timezone: America/Toronto
+    # Reconcile missed runs and retry pending collections after cooldown.
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      retry_exhausted:
+        description: Retry an exhausted slot without bypassing freshness checks
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-sortie-publication
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test collector
+        run: node --test tests/live-sortie.test.mjs
+      - name: Collect and publish on the isolated branch
+        env:
+          RETRY_EXHAUSTED: ${{ inputs.retry_exhausted || false }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          publication="$RUNNER_TEMP/sortie-publication"
+          remote=$(git ls-remote --heads origin refs/heads/live-data)
+          if [[ -n "$remote" ]]; then
+            git fetch origin refs/heads/live-data:refs/remotes/origin/live-data
+            git worktree add --detach "$publication" origin/live-data
+          else
+            git worktree add --detach "$publication" HEAD
+            git -C "$publication" switch --orphan live-data-publication
+          fi
+          node scripts/live/sortie/run.mjs "$publication"
+          if [[ ! -d "$publication/v1/live/sortie" ]]; then
+            exit 0
+          fi
+          git -C "$publication" add -A -- v1/live/sortie
+          if git -C "$publication" diff --cached --quiet; then
+            echo "No publication changes."
+            exit 0
+          fi
+          git -C "$publication" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update live Sortie data"
+          git -C "$publication" push origin HEAD:refs/heads/live-data

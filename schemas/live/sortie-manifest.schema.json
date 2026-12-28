@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "endpoint",
+    "slot",
+    "status",
+    "validFrom",
+    "validUntil",
+    "hash",
+    "path"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "endpoint": {
+      "const": "sortie"
+    },
+    "slot": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "status": {
+      "enum": [
+        "baseline",
+        "observed-change"
+      ]
+    },
+    "validFrom": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "validUntil": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^objects/[a-f0-9]{64}\\.json$"
+    }
+  }
+}
