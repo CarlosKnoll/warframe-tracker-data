@@ -1,0 +1,11 @@
+{
+  "accepted": {
+    "slot": "2026-12-28",
+    "hash": "ce565fca3c8116336a6be0cb0c0045674926465975550fcaef6da6bf8fde933d",
+    "fingerprints": {
+      "en": "9ed845819126c7191966ef061f9d53f02f59072888bfe242ca61b76e13b6d864",
+      "pt": "88adc9cd6c60ca6cf9ce0282ffe55ce8c53b68ac0215a95881ad2ed09d1be791"
+    }
+  },
+  "pending": null
+}
