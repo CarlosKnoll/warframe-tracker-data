@@ -17,7 +17,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-sortie-publication
+  group: live-data-publication
+  queue: max
   cancel-in-progress: false
 
 jobs:

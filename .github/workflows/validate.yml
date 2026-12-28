@@ -8,11 +8,14 @@ on:
     # Live Sortie has its own validation and publishes to live-data.
     paths-ignore:
       - '.github/workflows/live-sortie.yml'
+      - '.github/workflows/live-calendar.yml'
       - '.github/workflows/validate.yml'
       - 'scripts/live/**'
       - 'schemas/live/**'
       - 'tests/live-sortie.test.mjs'
+      - 'tests/live-calendar.test.mjs'
       - 'docs/live-sortie.md'
+      - 'docs/live-calendar.md'
   workflow_dispatch:
 
 jobs:
