@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "endpoint": "sortie",
-  "slot": "2026-12-31",
+  "slot": "2027-01-01",
   "status": "observed-change",
-  "validFrom": "2026-12-31T17:00:00.000Z",
-  "validUntil": "2027-01-01T17:00:00.000Z",
-  "hash": "495fab19851eaf154f84e6dcd306c80315b1e343eed7e1025c44dadcb77ff353",
-  "path": "objects/495fab19851eaf154f84e6dcd306c80315b1e343eed7e1025c44dadcb77ff353.json"
+  "validFrom": "2027-01-01T17:00:00.000Z",
+  "validUntil": "2027-01-02T17:00:00.000Z",
+  "hash": "bbec5e521a3da3f6699fba54ed87be4b3d5f09b2c0ad4e8f2e2d67db8e26bb62",
+  "path": "objects/bbec5e521a3da3f6699fba54ed87be4b3d5f09b2c0ad4e8f2e2d67db8e26bb62.json"
 }

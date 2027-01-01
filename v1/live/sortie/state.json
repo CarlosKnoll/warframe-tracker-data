@@ -1,10 +1,10 @@
 {
   "accepted": {
-    "slot": "2026-12-31",
-    "hash": "495fab19851eaf154f84e6dcd306c80315b1e343eed7e1025c44dadcb77ff353",
+    "slot": "2027-01-01",
+    "hash": "bbec5e521a3da3f6699fba54ed87be4b3d5f09b2c0ad4e8f2e2d67db8e26bb62",
     "fingerprints": {
-      "en": "9fb4ad01a49e5d2fcceef134374847e4287937d41508fa087899c4eb3aa61e3a",
-      "pt": "8d98c87c60bb3e4912c6a426c3414c4108ef2462f2e069aa80bc4c62f9fdab36"
+      "en": "e04c52959228db689691e46aefe68b92b26f99c0dac656ea05046a781bb2af5c",
+      "pt": "7fffa75b6e4b9d24f3761f083bb3f9aef84ec59cdd953ef71f34c236227b9788"
     }
   },
   "pending": null
